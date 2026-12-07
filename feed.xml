@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Project Ledger guides and tools</title>
+    <link>https://spartan3055.github.io/livestock-project-tax/</link>
+    <description>Free 4-H and FFA livestock project tax worksheet, calculator, and guides. Educational only, not tax advice.</description>
+    <language>en-us</language>
+    <atom:link href="https://spartan3055.github.io/livestock-project-tax/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>4-H / FFA Livestock Project Tax Calculator (2026) | Project Ledger</title>
+      <link>https://spartan3055.github.io/livestock-project-tax/calculator/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/livestock-project-tax/calculator/</guid>
+      <description>Enter auction money, add-ons, prizes, a 1099-MISC, and project expenses. Get net income, a printable line 8z statement, a 2026 filing check, and preparer flags.</description>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Market Animal Project Record &amp; Tax Summary (Google Sheets) | Project Ledger</title>
+      <link>https://spartan3055.github.io/livestock-project-tax/record-book/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/livestock-project-tax/record-book/</guid>
+      <description>A 4-H / FFA market animal record book spreadsheet with weigh-ins, feed, expenses, income, a 1099 check, and a tax summary that builds a line 8z statement.</description>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/livestock-project-tax/img/pin-record-book-1000x1500.png" type="image/png" length="172217"/>
+      <media:content url="https://spartan3055.github.io/livestock-project-tax/img/pin-record-book-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>Do 4-H and FFA Kids Pay Tax on Livestock Auction Money? (2026)</title>
+      <link>https://spartan3055.github.io/livestock-project-tax/guides/do-4-h-kids-pay-tax-on-livestock-auction-money/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/livestock-project-tax/guides/do-4-h-kids-pay-tax-on-livestock-auction-money/</guid>
+      <description>The sale is income, but expenses come off first, and many kids owe little or nothing. What the IRS says and when to ask a preparer.</description>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/livestock-project-tax/img/pin-auction-money-1000x1500.png" type="image/png" length="115849"/>
+      <media:content url="https://spartan3055.github.io/livestock-project-tax/img/pin-auction-money-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>Does My Child Need to File a Tax Return After an FFA Steer Sale? (2026 Rules)</title>
+      <link>https://spartan3055.github.io/livestock-project-tax/guides/does-my-child-need-to-file-taxes-ffa-steer-sale/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/livestock-project-tax/guides/does-my-child-need-to-file-taxes-ffa-steer-sale/</guid>
+      <description>The 2026 dependent filing test with the $1,350 line, explained with worked examples for a steer, hog, and lamb project.</description>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/livestock-project-tax/img/pin-filing-check-1000x1500.png" type="image/png" length="127403"/>
+      <media:content url="https://spartan3055.github.io/livestock-project-tax/img/pin-filing-check-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>The New $2,000 1099-MISC Threshold and Youth Livestock Auctions</title>
+      <link>https://spartan3055.github.io/livestock-project-tax/guides/1099-misc-2000-threshold-fair-livestock-auctions/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/livestock-project-tax/guides/1099-misc-2000-threshold-fair-livestock-auctions/</guid>
+      <description>Why fairs are asking for W-9s, what a 1099-MISC box 3 means, and why income under $2,000 still counts.</description>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+      <enclosure url="https://spartan3055.github.io/livestock-project-tax/img/pin-1099-2000-1000x1500.png" type="image/png" length="129450"/>
+      <media:content url="https://spartan3055.github.io/livestock-project-tax/img/pin-1099-2000-1000x1500.png" medium="image" type="image/png"/>
+    </item>
+    <item>
+      <title>Can You Subtract Feed and Vet Costs From a 4-H or FFA Project Sale?</title>
+      <link>https://spartan3055.github.io/livestock-project-tax/guides/deduct-feed-and-vet-costs-4-h-ffa-project/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/livestock-project-tax/guides/deduct-feed-and-vet-costs-4-h-ffa-project/</guid>
+      <description>Pub. 225 says to report net income, gross income minus expenses. What usually counts as a project expense and what records to keep.</description>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>The Kiddie Tax and 4-H / FFA Livestock Projects: When $2,700 Matters</title>
+      <link>https://spartan3055.github.io/livestock-project-tax/guides/kiddie-tax-4-h-ffa-livestock-project/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/livestock-project-tax/guides/kiddie-tax-4-h-ffa-livestock-project/</guid>
+      <description>When unearned income goes over $2,700, part of it may be taxed at the parent&#x27;s rate. Why the earned-or-unearned question matters.</description>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+    <item>
+      <title>Reporting a 4-H or FFA Project on Schedule 1, Line 8z (With a Sample Statement)</title>
+      <link>https://spartan3055.github.io/livestock-project-tax/guides/schedule-1-line-8z-4-h-ffa-project-statement/</link>
+      <guid isPermaLink="true">https://spartan3055.github.io/livestock-project-tax/guides/schedule-1-line-8z-4-h-ffa-project-statement/</guid>
+      <description>Where project income goes on Form 1040, what to write on line 8z, and a sample statement showing gross income and expenses.</description>
+      <pubDate>Mon, 23 Nov 2026 12:00:00 -0800</pubDate>
+    </item>
+  </channel>
+</rss>
